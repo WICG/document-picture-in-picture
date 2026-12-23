@@ -729,7 +729,7 @@ customize buttons and controls that need to respond to user input events such as
 <pre class="lang-javascript">
 const pipDocument = pipWindow.document;
 const video = pipDocument.querySelector('#video');
-const muteButton = pipDocument.document.createElement('button');
+const muteButton = pipDocument.createElement('button');
 muteButton.textContent = 'Toggle mute';
 muteButton.addEventListener('click', () => {
   video.muted = !video.muted;
