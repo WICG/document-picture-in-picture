@@ -195,7 +195,7 @@ The <dfn method for="DocumentPictureInPicture">requestWindow(options)</dfn> meth
     <a data-link-type="dfn" href="https://html.spec.whatwg.org/#close-a-top-level-traversable">close</a>
     |win|'s <a for="Window" dfn>navigable</a>.
 9. Optionally, the user agent can <a>close any existing picture-in-picture windows</a>.
-10. Set |pip traversable| to be the result of
+10. Let |pip traversable| be the result of
     <a data-link-type="dfn" href="https://html.spec.whatwg.org/#creating-a-new-top-level-traversable">creating a new top-level traversable</a>
     given <a>this</a>'s <a>relevant global object</a>'s <a>navigable</a>'s
     <a>active browsing context</a> and "<code>_blank</code>".
@@ -235,7 +235,7 @@ problems.
 
 If |options|["{{DocumentPictureInPictureOptions/preferInitialWindowPlacement}}"]
 exists and is true, then the user agent may use this hint to prefer behavior
-that is similar that is similar to steps 13 and 14, rather than considering any
+that is similar to steps 13 and 14, rather than considering any
 previous position or size of any previously closed |pip traversable| window.
 
 15. If |options|["{{DocumentPictureInPictureOptions/disallowReturnToOpener}}"] exists
