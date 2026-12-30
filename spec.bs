@@ -412,7 +412,7 @@ once it has enough consensus.
 
 Modify step 23.3 of
 <a data-link-type="dfn" href="https://html.spec.whatwg.org/#navigate">navigate</a>,
-"Queue a global task on the navigation and traversal task source given navigable's active window to abort a document and its descandants given navigable's active document.",
+"Queue a global task on the navigation and traversal task source given navigable's active window to abort a document and its descendants given navigable's active document.",
 and also insert a step 23.4 immediately after it:
 
 3. <a>Queue a global task</a> on the
@@ -549,13 +549,15 @@ This can make it unergonomic for websites to call
 since sometimes the document
 picture-in-picture window has <a>transient activation</a> while the opener does
 not.
+</p>
 
+<p>
 To make this easier, we will update the
 <a href="https://html.spec.whatwg.org/multipage/interaction.html#activation-notification">activation notification</a>
 steps to also trigger user activation in the opener when triggering user
 activation in a document picture-in-picture window. Additionally, when user
 activation is triggered in the opener, we will activate same-origin frames
-insides the document picture-in-picture window, similar to how same-origin
+inside the document picture-in-picture window, similar to how same-origin
 descendant frames are activated.
 </p>
 
@@ -780,7 +782,7 @@ function onLeavePiP() {
 }
 </pre>
 
-## Programatically resize the PiP window ## {#example-programmatic-resize}
+## Programmatically resize the PiP window ## {#example-programmatic-resize}
 
 The document picture-in-picture window supports the {{Window/resizeTo()}} and
 {{Window/resizeBy()}} APIs, but only with a user gesture on the PiP window:
