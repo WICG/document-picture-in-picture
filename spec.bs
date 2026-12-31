@@ -723,7 +723,7 @@ video.loop = true;
 
 ## Listening to events on the PiP Window ## {#example-listen-events}
 
-As part of creating an improved picture-in-picture experience, websites will often want
+As part of creating an improved picture-in-picture experience, websites will often want to
 customize buttons and controls that need to respond to user input events such as clicks.
 
 <pre class="lang-javascript">
@@ -846,7 +846,7 @@ await documentPictureInPicture.requestWindow({
 While a document picture-in-picture window is open, the user may manually
 resize or reposition it. If the document picture-in-picture window is closed,
 then reopened later, the user agent may use the previous position and size as
-a hint for where to place the new window rather than opening it in is original,
+a hint for where to place the new window rather than opening it in its original,
 default position.
 
 The site can provide a hint to the user agent that reusing the previous
